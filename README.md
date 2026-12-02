@@ -61,8 +61,8 @@ A full-stack Hospital & Patient Management System built with **Django**, **Djang
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repository-url>
-cd <your-project-directory>
+git clone https://github.com/JoelDataInsights/Hospital-Management-System.git
+cd Hospital-Management-System
 ```
 
 ### 2. Backend Setup (Django)
