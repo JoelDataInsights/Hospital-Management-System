@@ -88,7 +88,8 @@ python -m pip install -r requirements.txt
 
 Create your `.env` file from the example template:
 ```bash
-cp .env.example .env
+cp .env.example .env        # macOS / Linux
+copy .env.example .env      # Windows
 ```
 Open `.env` and configure your secrets:
 ```env
