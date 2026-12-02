@@ -83,7 +83,7 @@ source venv/bin/activate
 
 Install Python dependencies:
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Create your `.env` file from the example template:
