@@ -143,12 +143,12 @@ LOGIN_URL ='login'#The login page
 LOGIN_REDIRECT_URL ='dashboard'#Where to go after successful login
 LOGOUT_REDIRECT_URL ='login'#sends user to login after loging out
 
-MPESA_ENVIRONMENT = 'sandbox'  # Change to 'production' for live environment
+MPESA_ENVIRONMENT = config('MPESA_ENVIRONMENT', default='sandbox')  # Change to 'production' for live environment
 MPESA_CONSUMER_KEY = config('MPESA_CONSUMER_KEY')
 MPESA_CONSUMER_SECRET = config('MPESA_CONSUMER_SECRET')
-MPESA_SHORTCODE = '174379'  # Replace with your actual short code
-MPESA_EXPRESS_SHORTCODE = '174379'  # Replace with your actual short code
-MPESA_SHORTCODE_TYPE = 'paybill'  # Replace with your actual short code type
+MPESA_SHORTCODE = config('MPESA_SHORTCODE', default='174379')  # Replace with your actual short code
+MPESA_EXPRESS_SHORTCODE = config('MPESA_EXPRESS_SHORTCODE', default='174379')  # Replace with your actual short code
+MPESA_SHORTCODE_TYPE = config('MPESA_SHORTCODE_TYPE', default='paybill')  # Replace with your actual short code type
 MPESA_PASSKEY = config('MPESA_PASSKEY')
 MPESA_INITIATOR_USERNAME = config('MPESA_INITIATOR_USERNAME')
 MPESA_INITIATOR_SECURITY_CREDENTIAL = config('MPESA_INITIATOR_SECURITY_CREDENTIAL')
